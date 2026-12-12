@@ -1,3 +1,5 @@
+Licence note: the LICENSE file is the only licence for this repository. Older mentions of the MIT License or AG-SML v1.0 in these files are out of date.
+
 # Universal Lattice
 
 Zero-to-free economy. Truth-signed. Joy-encrypted. Mercy-first.
